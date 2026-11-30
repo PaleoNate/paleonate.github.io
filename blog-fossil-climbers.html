@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recognizing Fossil Climbers | Jud Lab</title>
+<title>Putting a number on fossil lianas | Jud Lab</title>
 <meta name="description" content="A wood-anatomy calculator that estimates how likely it is that a fossil dicot stem came from a climbing plant, and how confident that estimate is.">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="blog.css">
+<!-- Fonts used by the calculator only -->
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* Post-specific styles. Everything is scoped to .post so the site header,
-   nav and footer from style.css are left alone. */
+/* Calculator styles only. The post text uses the shared blog.css styles
+   like every other post. */
 :root {
   --p-surface: #ffffff;
   --p-ink: #1d1d1b;
@@ -62,31 +63,15 @@
   --p-point: #ffffff;
 }
 
-main.post { max-width: none; padding: 0; color: var(--p-ink); font: 18px/1.65 "Source Serif 4", Georgia, serif; }
-.post p { max-width: none; }
-.post .col { max-width: 720px; margin: 0 auto; padding: 48px 16px 8px; }
-.post .col.end { padding-top: 8px; padding-bottom: 72px; }
-.post .wide { max-width: 1040px; margin: 32px auto; padding: 0 16px; }
-.post h1 {
-  font-family: "Source Serif 4", Georgia, serif;
-  font-size: clamp(30px, 5vw, 42px);
-  line-height: 1.15;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  margin: 0 0 12px;
+/* Let the calculator run wider than the 42rem text column */
+.post .wide {
+  width: min(1040px, calc(100vw - 32px));
+  margin: 32px 0 32px calc(50% - min(520px, 50vw - 16px));
 }
-.post .dek { font-size: 20px; color: var(--p-ink-2); margin: 0 0 18px; font-style: italic; }
-.post .byline { font: 500 13px/1.4 "IBM Plex Sans", sans-serif; color: var(--p-ink-3); letter-spacing: 0.02em; text-transform: uppercase; margin-bottom: 36px; }
-.post h2 { font-family: "Source Serif 4", Georgia, serif; font-size: 26px; font-weight: 600; margin: 44px 0 12px; line-height: 1.25; }
-.post p { margin: 0 0 18px; }
-.post a { color: var(--p-self); }
-.post code { font-family: "IBM Plex Mono", monospace; font-size: 0.86em; }
-.post ol, .post ul { padding-left: 1.3em; margin: 0 0 18px; }
-.post li { margin-bottom: 8px; }
-.post .callout { border-left: 3px solid var(--p-ink-3); padding: 4px 0 4px 18px; color: var(--p-ink-2); margin: 32px 0 0; }
 
 /* ---------- calculator ---------- */
 .calc {
+  color: var(--p-ink);
   background: var(--p-surface);
   border: 1px solid var(--p-rule);
   border-radius: 10px;
@@ -96,7 +81,7 @@ main.post { max-width: none; padding: 0; color: var(--p-ink); font: 18px/1.65 "S
   line-height: 1.45;
 }
 .calc-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
-.post .calc-head h2 { margin: 0; font-size: 26px; }
+.post .calc-head h2 { margin: 0; font-family: "Source Serif 4", Georgia, serif; font-size: 26px; font-weight: 600; line-height: 1.25; }
 .calc-head .sub { color: var(--p-ink-3); font-size: 14px; }
 .calc-grid { display: grid; grid-template-columns: 350px 1fr; gap: 32px; }
 @media (max-width: 880px) { .calc-grid { grid-template-columns: 1fr; } }
@@ -185,42 +170,45 @@ main.post { max-width: none; padding: 0; color: var(--p-ink); font: 18px/1.65 "S
   </div>
 </header>
 
-<main class="post">
-<div class="col">
-  <h1>Putting a number on fossil lianas</h1>
-  <p class="dek">A calculator for estimating how likely it is that a piece of fossil wood came from a climbing plant.</p>
-  <div class="byline">Nathan Jud &middot; November 1, 2026 &middot; with Julieta Rosell, Mark Olson, Chris Che-Castaldo and Ben Zahnd</div>
+<main>
+<article class="post">
+  <a class="back" href="blog.html">← All posts</a>
+<h1>Putting a number on fossil lianas</h1>
+<div class="date">November 1, 2026 &middot; with Julieta Rosell, Mark Olson, Chris Che-Castaldo, and Ben Zahnd</div>
+
+  <p><i>Summary: A calculator for estimating how likely it is that a piece of fossil wood came from a climbing plant, 
+  and how confident we can be in that estimate.</i></p>
 
   <p>Lianas and other climbing plants reach the forest canopy by climbing on other plants. 
-     In this way, they can grow up into the canopy quickly instead of investing their resources into a thick trunk. 
-     That strategy is evident in the wood. The vessels, the conduits that carry water, 
-     tend to appear wide compared to those in a tree branch of the same diameter, 
-     and many climbers also have cambial variants that keep the stem flexible and help it withstand being twisted.</p>
+    In this way, they can grow up into the canopy quickly instead of investing their resources in a thick trunk. 
+    That strategy is evident in the wood. The vessels (the conduits that carry water) 
+    tend to be wide compared with those in a tree branch of the same diameter, 
+    and many climbers also have cambial variants that keep the stem flexible and help it withstand being twisted.</p>
 
   <p>Paleobotanists have relied on these features for a long time to recognize lianas among fossil woods. 
-     However, deciding whether the vessels look wide enough to conclude the stem probably came from a liana has been a judgment call. 
-     Basically a mental comparison with all the woods we have observed or at least with closely related species. 
-     Any two paleobotanists might look at the same specimen and reach different conclusions, or have different confidence in the same conclusion.</p>
+    However, deciding whether the vessels are wide enough to conclude that the stem probably came from a liana has been a judgment call: 
+    basically a mental comparison with all the woods we have observed, or at least with closely related species. 
+    Two paleobotanists might look at the same specimen and reach different conclusions, or reach the same conclusion with different confidence.</p>
 
   <p>What I find exciting is that we can now put numbers on that judgment, 
-     thanks to the excellent dataset my co-authors Julieta Rosell and Mark Olson assembled. 
-     They measured stem diameter, vessel diameter, and vessel frequency in living dicots and 
-     for each plant they also recorded the presence or absence of successive cambia (a type of cambial variant) 
-     and the growth habit: 779 species in all, 87 of them climbers (Rosell &amp; Olson 2014). 
-     Together, we used those measurements to train a statistical model. 
-     Given the same measurements from a fossil, the model estimates the probability that the stem came from a climber, 
-     along with how confident we can be in that estimate. The full method, including a version that also considers the fossil's phylogenetic position, 
-     is in our paper coming out in <em>New Phytologist</em>. The calculator below uses only the wood anatomy measurements.</p>
+    thanks to the excellent dataset my co-authors Julieta Rosell and Mark Olson assembled. 
+    They measured stem diameter, vessel diameter, and vessel frequency in living dicots, and 
+    for each plant they also recorded the presence or absence of successive cambia (a type of cambial variant) 
+    and the growth habit: 779 species in all, 87 of them climbers (Rosell and Olson 2014). 
+    Together, we used those measurements to train a statistical model. 
+    Given the same measurements from a fossil, the model estimates the probability that the stem came from a climber, 
+    along with how confident we can be in that estimate. The full method, including a version that also considers the fossil&rsquo;s phylogenetic position, 
+    is in our paper coming out in <i>New Phytologist</i>. The calculator below uses only the wood-anatomy measurements.</p>
 
-  <p>The model is mostly a formal version of the "wide vessels for its stem diameter" comparison. 
-     Larger stems have larger vessels in nearly every plant, 
-     so the model compares a specimen's vessels with what a typical dicot stem of the same diameter would have, 
-     and it does the same for the number of vessels per square millimeter.</p>
+  <p>The model is mostly a formal version of the &ldquo;wide vessels for its stem diameter&rdquo; comparison. 
+    Larger stems have larger vessels in nearly every plant, 
+    so the model compares a specimen&rsquo;s vessels with what a typical dicot stem of the same diameter would have, 
+    and it does the same for the number of vessels per square millimeter.</p>
 
-  <p>Recognizing climbers in the fossil record is useful because they are closely tied to climate. 
-     Climbing plants are most diverse in the tropics, and their abundance depends on things like water availability, climate, and disturbance history. 
-     So, a reliable way to identify them in fossil wood assemblages gives us another line of evidence for reconstructing ancient environments alongside evidence from leaves and pollen.</p>
-</div>
+  <p>Recognizing climbers in the fossil record is useful because their diversity and abundance are closely tied to the environment. 
+    Climbing plants are most diverse in the tropics, and their abundance depends on water availability, climate, and disturbance history. 
+    So a reliable way to identify them in fossil wood assemblages gives us another line of evidence for reconstructing ancient environments, 
+    alongside evidence from leaves and pollen.</p>
 
 <div class="wide">
   <div class="calc" id="calc">
@@ -293,28 +281,34 @@ main.post { max-width: none; padding: 0; color: var(--p-ink); font: 18px/1.65 "S
   </div>
 </div>
 
-<div class="col end">
   <h2>How to measure</h2>
-  <p>Measure vessels the way they were measured in the training data (Rosell &amp; Olson 2014): in the outer wood of a stem whose diameter you know. Vessel diameter increases from the pith outward, so measurements from wood near the pith, or from fragments of unknown radial position, will underestimate vessel diameter. Treat predictions from those specimens with caution.</p>
+  <p>Measure vessels the way they were measured in the training data (Rosell and Olson 2014): in the outer wood of a stem whose diameter you know. 
+    Vessel diameter increases from the pith outward, so measurements from wood near the pith, or from fragments of unknown radial position, 
+    can underestimate vessel diameter. Treat predictions from those specimens with caution.</p>
 
   <h2>What the calculator does</h2>
   <ol>
     <li><strong>Transforms the measurements exactly as the training data were transformed.</strong> All three are log-transformed, vessel diameter and frequency are compared with what is typical for a stem of that diameter (using the regressions fitted to the training data), and everything is standardized with the training means and standard deviations. These constants come from the training data and are never refit on new specimens.</li>
-    <li><strong>Predicts from wood traits alone.</strong> The model's fixed effects are evaluated across the full posterior, which gives a distribution of probabilities rather than a single number.</li>
-    <li><strong>Leaves phylogeny out.</strong> The model in our <em>New Phytologist</em> paper can also place a fossil on the family tree of living plants, using its age and taxonomy, and borrow information from its relatives. This calculator uses the traits only.</li>
-    <li><strong>Makes a call.</strong> A specimen is classified as a climber (non-self-supporting) when the posterior median exceeds the threshold of 0.39, chosen to maximize F1 in cross-validation.</li>
+    <li><strong>Predicts from wood traits alone.</strong> The model&rsquo;s fixed effects are evaluated across the full posterior, which gives a distribution of probabilities rather than a single number.</li>
+    <li><strong>Leaves phylogeny out.</strong> The model in our <i>New Phytologist</i> paper can also place a fossil on the family tree of living plants, using its age and taxonomy, and borrow information from its relatives. This calculator uses the traits only.</li>
+    <li><strong>Makes a call.</strong> A specimen is classified as a climber (non-self-supporting) when the posterior median exceeds the threshold of 0.39, which was chosen to maximize the F1 score in cross-validation.</li>
   </ol>
 
   <h2>Reading the results</h2>
   <ul>
-    <li>Report the probability and its interval, not only the class. A specimen whose interval spans the threshold is genuinely uncertain.</li>
+    <li>Report the probability and its interval, not just the classification. A specimen whose interval spans the threshold is genuinely uncertain.</li>
     <li>Measurements outside the training range are extrapolations, and the calculator flags them.</li>
-    <li>The model was trained on extant dicots with stem diameters under 50&nbsp;cm. It does not apply to monocots, gymnosperms or other woody groups.</li>
-    <li>The calculator uses a thinned sample of the model's combined posterior: 4,700 draws, 50 from each of the 94 retained bootstrap replicates. 
-       The intervals therefore carry both uncertainty in the model's parameters and uncertainty from which specimen represented each species in the training data. 
-       Medians agree with the paper's to within Monte Carlo error (about &plusmn;0.01).</li>  
+    <li>The model was trained on extant dicots with stem diameters under 50&nbsp;cm. It does not apply to monocots, gymnosperms, or other woody groups.</li>
+    <li>The calculator uses a thinned sample of the model&rsquo;s combined posterior: 4,700 draws, 50 from each of the 94 retained bootstrap replicates. 
+       The intervals therefore carry both uncertainty in the model&rsquo;s parameters and uncertainty from which specimen represented each species in the training data. 
+       Medians agree with the paper&rsquo;s to within Monte Carlo error (about &plusmn;0.01).</li>
   </ul>
-</div>
+
+<!-- TODO: add a References section (<h2>References</h2> + <ul class="references">) as in the Potomac post:
+     Rosell and Olson 2014, and the New Phytologist paper once it is out. -->
+
+</article>
+
 </main>
 
 <footer class="site-footer">
