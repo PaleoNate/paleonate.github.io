@@ -19,6 +19,10 @@
   flex-direction: column;
 }
 
+.post-card[hidden] {
+  display: none;
+}
+
 .post-card a {
   color: inherit;
   text-decoration: none;
@@ -75,6 +79,32 @@
 .post-card.no-link .card-text p {
   margin: 0.6rem 0 0;
   font-size: 0.95rem;
+}
+
+/* ---------- Topic filter buttons ---------- */
+.tag-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag-filter button {
+  font: inherit;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.tag-filter button[aria-pressed="true"] {
+  background: currentColor;
+}
+
+.tag-filter button[aria-pressed="true"] {
+  background: rgba(128, 128, 128, 0.25);
+  border-color: currentColor;
 }
 
 /* ---------- Individual post pages ---------- */
