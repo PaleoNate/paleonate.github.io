@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finding Charles Read's lost plant sites | Jud Lab</title>
+<meta name="description" content="How an 85-year-old Smithsonian collection, a Kansas City student project, and a handful of conodonts dated a late Pennsylvanian flora from New Mexico.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="blog.css">
+<style>
+  /* Only for the temporary photo placeholders; delete once real images are in */
+  .photo-placeholder {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 14rem; padding: 1rem;
+    border: 2px dashed rgba(127,127,127,0.45); border-radius: 4px;
+    background: rgba(127,127,127,0.08);
+    text-align: center; opacity: 0.8;
+  }
+  /* Only for drafting notes; delete this rule and every .outline-note block before posting */
+  .outline-note {
+    border-left: 4px solid #d08a2b; background: rgba(208,138,43,0.10);
+    padding: 0.6rem 0.9rem; margin: 1rem 0; font-size: 0.92em;
+  }
+  .outline-note::before { content: "OUTLINE NOTE: "; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">Jud Lab <span>· Paleobotany</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="people.html">People</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="plants.html">Plant photos</a>
+      <a href="blog.html" aria-current="page">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article class="post">
+  <a class="back" href="blog.html">← All posts</a>
+
+<h1>Finding Charles Read's lost plant sites</h1>
+<div class="date">December 2026</div>
+
+<p><i>Summary: in 1941, USGS paleobotanist Charles Read collected plant fossils at two sites in northern New Mexico and never described them. Over 80 years later, we recognized one of the species in his collection also occurs in Missouri, where it was recently re-described by a William Jewell College student for her undergraduate thesis. Following his field notes, we relocated the sites, dated them with conodonts and pollen, and found that drought-tolerant plants that become common in the Midcontinent during the Late Pennsylvanian were already present in the seasonal dry Middle Pennsylvanian wetlands of western Pangea.</i></p>
+
+<p>Around 307 million years ago, during the middle-late Pennsylvanian transition, the lycopsid-dominated tropical coal swamps of North America gave way to tree-fern-dominated swamps (Phillips et al. 1974; DiMichele et al. 2023) in response to a combination of factors related to climate change. Those climate changes also affected vegetation in seasonally dry habitats like those of the American mid-continent, where coals are thin and rare in Upper Pennsylvanian rocks, and in the Western Pangea (now New Mexico) where coals are rare before and after the transition. However there are very few well-dated plant fossil sites from just <i>before</i> the boundary in New Mexico, so our understanding of change in that region not as complete as in the coals back east.</p>
+
+<figure>
+  <div class="photo-placeholder">Map of Pangea in the Late Pennsylvanian, with New Mexico and Kansas City marked (your own drawing, or one you have permission to use)</div>
+  <figcaption>[Caption]</figcaption>
+</figure>
+
+<p>In 1941, USGS geologist Charles Read collected plant fossils at two sites from the Pennsylvanian of New Mexico, but he never described them. Read called the sites "Valley Ranch" in his field notes, near the village of Pecos.
+At some point, details about the location of the sites were lost, though the specimens remained at the Smithsonian. In 2025, Elizabeth Wilson (a graduate of William Jewell College) re-described a species of fossil plant, <i>Neuralethopteris lindahlii</i>, from new material in the Upper Pennsylvanian rocks around Kansas City, Missouri. She scoured the literature for occurrences of this species, but found none outside the Kansas City area except a mention by Read in 1963 that it is also common in the Southwestern US. When she presented her work at a meeting, Bill DiMichele of the Smithsonian recognized it as the same species that dominates Read’s collection from "Valley Ranch".</p> 
+
+<figure>
+  <div class="photo-placeholder">A drawer or hand samples of the Read collection, USNM</div>
+  <figcaption>[Caption]</figcaption>
+</figure>
+
+<p><i>Neuralethopteris</i> is a genus of medullosan gymnosperm, generally known from Late Mississippian to early Middle Pennsylvanian deposits. It is an excellent example of the challenge of working with leaves of this group. Not only are they convergent on ferns, but distinguishing the genera can be tricky. The mixed-up names don’t help. <i>Neuralethopteris</i> combines characters typical of <i>Neuropteris</i> and <i>Alethopteris</I>. The discovery of <i>Neuralethopteris lindahlii</i> in the Late Pennsylvanian deposits of Missouri was a surprise because it is much younger than other <i>Neuralethopteris</i>. </p>
+
+<figure>
+  <div class="photo-placeholder">Side-by-side: <i>N. lindahlii</i> from Read's New Mexico collection (USGS 8939) and from the Dennis Formation, Clay County, Missouri (KU Paleobotany Collections)</div>
+  <figcaption>[Caption. Bridges et al. 2026, Fig. 2, shows this pairing; use your own photos or check permissions.]</figcaption>
+</figure>
+
+<p>Recognizing <I>N. lindahlii</i> in Read’s collections sent us back to the field, where, working from Read's field notes and his specimens, Spencer Lucas (New Mexico Museum of Natural History and Science)
+relocated the original collecting sites. We read through Read’s published Valley Ranch Section, but it was drawn drawn at 300 ft to the inch and he did not mark the location of the plant-bearing beds. The key was matching three red-bed intervals in Read's section to the same intervals on the ground. The lower plant bed was a 4-inch lens of olive-brown shale that was likely removed by road construction, but a thin papery shale matching Read's description still yields plant fragments. The upper level turned up in the embankment of an old dirt road. Spencer Lucas measured a new section, with thanks to Paul May, John Rogers and the landowners.</p>
+
+<p>With the species matched and Read’s sites relocated, the next question is are the sites in New Mexico and Missouri the same age? We finally pinned down the age of the sites with the help of David Bridges (Missouri Geological Survey) and Cortland Eble (Kentucky Geological Survey).</p>
+
+<p>Across much of North America, Pennsylvanian rocks are characterized by alternating layers of terrestrial and marine deposits that formed as sea level rose and fell. Conodonts are tiny tooth-like elements of extinct jawless fish that evolved quickly, so they are very useful as index fossils. Different morphologies can be used to correlate rocks of approximately the same age when they are preserved. Index fossils work best when they are abundant, widespread, and of short duration in the rock record. Conodonts are all three. From six limestone samples, three above and three below the plant bed, Bridges obtained several hundred conodonts in seven genera. Lower samples are in the <i>Idiognathodus delicatus</i> zone; upper samples are in the <i>Swadelina neoshoensis</i> zone. That correlates the interval with the Middle Pennsylvanian Appanoose Subgroup of the (Marmaton Group) in Missouri, well below the beds of the Kansas City Group where <I>N. lindahlii</i> was described.</p>
+
+<figure>
+  <div class="photo-placeholder">A few <i>Swadelina neoshoensis</i> conodont elements (Bridges et al. 2026, plates 9–18; check reuse with Missouri Geological Survey)</div>
+  <figcaption>[Caption, with scale]</figcaption>
+</figure>
+
+<figure>
+  <div class="photo-placeholder"><i>Lycospora</i> and <i>Thymospora</i> spores from Read's samples</div>
+  <figcaption>[Caption]</figcaption>
+</figure>
+
+<p>Pollen and spores are similarly useful as index fossils, but they also carry a climate signal. Eble recovered pollen and spores, including typical Middle Pennsylvanian spores like <I>Lycospora</i> and <i>Thymospora</i> as well as saccate pollen like <I>Florinites</i>. All of this is consistent with Middle Pennsylvanian age in western Pangea.</p>
+
+<p>The New Mexico sites with <i>N. lindahlii</i> turned out to be older than the ones in Missouri. In combination with other information about climate, the flora including <i>N. lindahlii<i> was adapted to seasonally dry conditions in the west that spread eastward across tropical Pangea as the world warmed during the Late Pennsylvanian. This is consistent with the observation that the two species of medullosans in Read’s collections, <I>N. lindahlii</i> and <i>Macroneuropteris macrophylla</i> show adaptations to seasonally dry conditions. <i>N. lindahlii</i> has small pinnules with a vaulted lamina and curled-under (revolute) margins, <i>Macroneuropteris</i> has thick cuticles and sunken stomata, and both probably shed their pinnules. The same <i>Neuralethopteris</i>–<i>Macroneuropteris</i> pairing shows up in the Late Pennsylvanian Galesburg Shale, Dennis and Plattsburg formations around Kansas City. In New Mexico, tropical conifers (also an indicator of seasonally dry conditions) occur in Read’s collection too, but conifers don’t show up in Missouri until well in to the Kansas City Group (Bonner Springs Formation), and they don’t become common until you get to the later part of the Late Pennsylvanian .
+</p>
+
+<figure>
+  <div class="photo-placeholder"><i>Neuralethopteris lindahlii</i> pinnules with the revolute margins and venation labeled (USNM 798784)</div>
+  <figcaption>[Caption, with scale]</figcaption>
+</figure>
+
+<figure>
+  <div class="photo-placeholder"><i>Macroneuropteris macrophylla</i> pinnule showing the cordate base and midvein (USNM 798786)</div>
+  <figcaption>[Caption, with scale]</figcaption>
+</figure>
+
+<figure>
+  <div class="photo-placeholder"><i>Walchia</i> sp. conifer shoot from USGS 8948 (USNM 798731)</div>
+  <figcaption>[Caption, with scale]</figcaption>
+</figure>
+
+<p>So, we hypothesize that this community lived in western Pangea first and expanded eastward during the drier phases of the glacial–interglacial cycles. The test this story needs is for someone to look for <i>N. lindahlii</i> fossils in Middle Pennsylvanian shales around Kansas City. Finding Middle Pennsylvanian <i>Neuralethopteris</i> would both fill in a critical gap in the record of the genus, and change our understanding of the distribution of the group.</p>
+
+<h2>Acknowledgments</h2>
+
+<p>None of this would have been possible without the curation of historic collections at the Smithsonian, undergraduate students interested in doing original research, and the fieldwork to track down where Read collected.</p>
+
+<div class="outline-note">Name people: Bill DiMichele, Spencer Lucas, David Bridges, Cortland Eble, Elizabeth Wilson, Claire Burch, Mike Schorr, Paul May, John Rogers, the Pecos landowners, NMNH collections staff.
+  Add how to get the papers: link the Elsevier share link while it's live (it expires), and say you're happy to share the Wilson and Bridges papers.</div>
+
+<h2>References</h2>
+<ul>
+  <li>Bashforth, A.R., DiMichele, W.A., Eble, C.F., Falcon-Lang, H.J., Looy, C.V. &amp; Lucas, S.G. 2021. The environmental implications of upper Paleozoic plant-fossil assemblages with mixtures of wetland and drought-tolerant taxa in tropical Pangea. <i>Geobios</i> 68: 1–45.</li>
+  <li>Bridges, D.L., Lucas, S.G. &amp; Jud, N.A. 2026. Conodonts from a portion of the Valley Ranch section, Sangre de Cristo Mountains, north-central New Mexico, U.S.A. <i>Missouri Department of Natural Resources, Missouri Geological Survey, Report of Investigations</i> 78. 63 p.</li>
+  <li>DiMichele, W.A., Eble, C.F., Pfefferkorn, H.W., Elrick, S.D., Nelson, W.J. &amp; Lucas, S.G. 2023. Kasimovian floristic change in tropical wetlands and the Middle–Late Pennsylvanian boundary event. <i>Geological Society, London, Special Publications</i> 535: 293–335. <a href="https://doi.org/10.1144/SP535-2022-228">doi:10.1144/SP535-2022-228</a></li>
+  <li>Heckel, P.H. 2008. Pennsylvanian cyclothems in Midcontinent North America as far-field effects of waxing and waning of Gondwana ice sheets. <i>Geological Society of America Special Paper</i> 441: 275–290.</li>
+  <li>Jud, N.A., Lucas, S.G., Eble, C.F. &amp; DiMichele, W.A. 2026. Late Desmoinesian plants from the Valley Ranch section, upper Alamitos Formation, New Mexico: New insights into tropical western Pangean vegetation. <i>Review of Palaeobotany and Palynology</i> 355: 105709. <a href="https://doi.org/10.1016/j.revpalbo.2026.105709">doi:10.1016/j.revpalbo.2026.105709</a></li>
+  <li>Phillips, T.L., Peppers, R.A., Avcin, M.J. &amp; Laughnan, P.F. 1974. Fossil plants and coal: patterns of change in Pennsylvanian coal swamps of the Illinois Basin. <i>Science</i> 184: 1367–1369. <a href="https://doi.org/10.1126/science.184.4144.1367">doi:10.1126/science.184.4144.1367</a></li>
+  <li>Read, C.B. 1941. Unpublished field notebook, northern New Mexico. U.S. Geological Survey Archives.</li>
+  <li>Read, C.B. &amp; Mamay, S.H. 1964. Upper Paleozoic floral zones and floral provinces of the United States. <i>U.S. Geological Survey Professional Paper</i> 454-K. <a href="https://doi.org/10.3133/pp454K">doi:10.3133/pp454K</a></li>
+  <li>Schachat, S. et al. 2023. Vegetational change during the Middle–Late Pennsylvanian transition in western Pangaea. <i>Geological Society, London, Special Publications</i> 535: 337–359. <a href="https://doi.org/10.1144/SP535-2022-281">doi:10.1144/SP535-2022-281</a></li>
+  <li>Stull, G.W., DiMichele, W.A., Falcon-Lang, H.J., Nelson, W.J. &amp; Elrick, S. 2012. Palaeoecology of <i>Macroneuropteris scheuchzeri</i>, and its implications for resolving the paradox of 'xeromorphic' plants in Pennsylvanian wetlands. <i>Palaeogeography, Palaeoclimatology, Palaeoecology</i> 331: 162–176.</li>
+  <li>Sutherland, P.K. 1963. Paleozoic rocks. In: <i>Geology of part of the southern Sangre de Cristo Mountains, New Mexico</i>. New Mexico Bureau of Mines and Mineral Resources Memoir 11: 22–46.</li>
+  <li>Wilson, E., Burch, C., Schorr, M. &amp; Jud, N.A. 2025. Revision of <i>Neuralethopteris lindahlii</i> White, an unusual medullosan foliage fossil from the Upper Pennsylvanian in Missouri. <i>International Journal of Plant Sciences</i> 186: 167–177. <a href="https://doi.org/10.1086/734306">doi:10.1086/734306</a></li>
+</ul>
+
+  <div class="post-footer"><a href="blog.html">← Back to all posts</a></div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>Dr. Nathan A. Jud · Paleobotany</div>
+    <div class="footer-links">
+      <a href="https://github.com/PaleoNate">GitHub</a>
+      <a href="https://twitter.com/PaleoNate">Twitter</a>
+      <a href="https://www.instagram.com/paleonate/">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
