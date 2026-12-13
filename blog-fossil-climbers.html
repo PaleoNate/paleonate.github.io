@@ -176,31 +176,31 @@
 <h1>Putting a number on fossil lianas</h1>
 <div class="date">November 1, 2026 &middot; with Julieta Rosell, Mark Olson, Chris Che-Castaldo, and Ben Zahnd</div>
 
-  <p><i>Summary: A calculator for estimating how likely it is that a piece of fossil wood came from a climbing plant, 
-  and how confident we can be in that estimate.</i></p>
+  <p><i>Summary: Below you will find a calculator for estimating how likely it is that a piece of fossil wood came from a 
+    self-supporting plant (tree or shrub) or a non-self-supporting plant (e.g. a liana) based on wood anatomy. The calculator
+    returns an estimate and probability distribution. Details are published in Jud et al. 2027 in New Phytologist.</i></p>
 
-  <p>Lianas and other climbing plants reach the forest canopy by climbing on other plants. 
-    In this way, they can grow up into the canopy quickly instead of investing their resources in a thick trunk. 
-    That strategy is evident in the wood. The vessels (the conduits that carry water) 
-    tend to be wide compared with those in a tree branch of the same diameter, 
-    and many climbers also have cambial variants that keep the stem flexible and help it withstand being twisted.</p>
+  <p>Lianas are an important part of most tropical forests; they take advantage of gaps and dosturbance to grow quickly,
+    they compete with trees for resources, and they increase canopy connectivity for many animals.  
+    Their strategy of optimizing fast growth and using other plants for mechanical support is obvious in the wood anatomy. 
+    The vessels (the conduits that carry water) tend to be wider and longer than those in a tree branch of the same diameter, 
+    and many have unusual patterns of wood development that generate distinctive anatomy to help keep the stem flexible.</p>
 
   <p>Paleobotanists have relied on these features for a long time to recognize lianas among fossil woods. 
     However, deciding whether the vessels are wide enough to conclude that the stem probably came from a liana has been a judgment call: 
     basically a mental comparison with all the woods we have observed, or at least with closely related species. 
     Two paleobotanists might look at the same specimen and reach different conclusions, or reach the same conclusion with different confidence.</p>
 
-  <p>What I find exciting is that we can now put numbers on that judgment, 
-    thanks to the excellent dataset my co-authors Julieta Rosell and Mark Olson assembled. 
-    They measured stem diameter, vessel diameter, and vessel frequency in living dicots, and 
-    for each plant they also recorded the presence or absence of successive cambia (a type of cambial variant) 
-    and the growth habit: 779 species in all, 87 of them climbers (Rosell and Olson 2014). 
+  <p>Now we can put numbers on that judgment. 
+    Several years ago, my co-authors Julieta Rosell and Mark Olson assembled an excellent training dataset.
+    They measured stem diameter, vessel diameter, and vessel frequency in trees, shrubs, and non-self-supporting plants:
+    779 species in all, 87 of them climbers (Rosell and Olson 2014). 
     Together, we used those measurements to train a statistical model. 
-    Given the same measurements from a fossil, the model estimates the probability that the stem came from a climber, 
+    Given the same measurements from a fossil, the model estimates the probability that the stem came from a climber or other non-self-supporting plant, 
     along with how confident we can be in that estimate. The full method, including a version that also considers the fossil&rsquo;s phylogenetic position, 
     is in our paper coming out in <i>New Phytologist</i>. The calculator below uses only the wood-anatomy measurements.</p>
 
-  <p>The model is mostly a formal version of the &ldquo;wide vessels for its stem diameter&rdquo; comparison. 
+  <p>The model is more sophisticated version of the &ldquo;wide vessels for its stem diameter&rdquo; comparison. 
     Larger stems have larger vessels in nearly every plant, 
     so the model compares a specimen&rsquo;s vessels with what a typical dicot stem of the same diameter would have, 
     and it does the same for the number of vessels per square millimeter.</p>
